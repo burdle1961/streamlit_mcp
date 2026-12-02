@@ -1,5 +1,5 @@
 streamlit
 openai
 python-dotenv
-mcp
+mcp==2.3.0
 httpx
